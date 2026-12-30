@@ -1,0 +1,17 @@
+.stat-value {
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.stat-label {
+    font-size: 0.78rem;
+    color: #5c636a;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+
+.report-table-wrap {
+    max-height: 360px;
+    overflow-y: auto;
+}

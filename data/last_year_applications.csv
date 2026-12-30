@@ -1,0 +1,9 @@
+application_id,applicant_name,applicant_email,phone_number,program_name,gpa,submitted_date,status
+APP-2025-001,Aarav Sharma,aarav.sharma@example.com,9876543210,Computer Science,3.85,2025-01-15,APPROVED
+APP-2025-002,Priya Nair,priya.nair@example.com,9876543211,Data Science,3.92,2025-01-16,PENDING
+APP-2025-003,Rohan Verma,rohan.verma@example.com,9876543212,Mechanical Engineering,3.40,2025-01-18,REJECTED
+APP-2025-004,Ananya Iyer,ananya.iyer@example.com,9876543213,Computer Science,3.78,2025-01-20,APPROVED
+APP-2025-005,Vikram Patel,vikram.patel@example.com,9876543214,Electrical Engineering,3.60,2025-01-22,PENDING
+APP-2025-006,,missing.name@example.com,9876543215,Data Science,3.50,2025-01-23,PENDING
+APP-2025-007,Kavya Reddy,invalid-email,9876543216,Computer Science,3.70,2025-01-24,APPROVED
+APP-2025-008,Siddharth Rao,siddharth.rao@example.com,9876543217,Business Analytics,not-a-number,2025-01-25,PENDING

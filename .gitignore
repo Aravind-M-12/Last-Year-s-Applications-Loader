@@ -1,0 +1,14 @@
+# Maven build output
+target/
+
+# Embedded H2 runtime database files
+data/*.mv.db
+data/*.trace.db
+
+# IDE / OS files
+.vscode/
+.idea/
+*.iml
+*.log
+.DS_Store
+Thumbs.db
